@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Flight Tracker",
+    "slug": "flight-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0b1020"
+    },
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": { "backgroundColor": "#0b1020" }
+    },
+    "web": { "favicon": "./assets/favicon.png" }
+  }
+}
